@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Appointment System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <h2><i class="fa-solid fa-hand-holding-heart" style="color: rgb(255, 255, 255);"></i>  MediCare</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#doctors">Doctors</a></li>
+                <li><a href="#appointment">Appointment</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="left">
+
+            <h1>Your Health,<br>Our Priority</h1>
+
+            <p>
+                Book appointments with experienced doctors
+                and receive quality healthcare services.
+            </p>
+
+            <a href="#appointmentForm"><button>Book Appointment</button></a>
+
+        </div>
+
+        <div class="right">
+            <img src="./images/Hospital.jpg" alt="Hospital">
+        </div>
+
+    </section>
+
+    <!-- Services -->
+    <section class="services">
+
+        <h2>Our Services</h2>
+
+        <div class="service-box">
+
+            <div class="card">
+                <i class="fa-solid fa-hand-holding-heart fa-5x" style="color: rgb(116, 192, 252);"></i>
+                <h3>Cardiology</h3>
+                <p>Heart care specialists.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-bandage fa-5x" style="color: rgb(255, 212, 59);"></i>
+                <h3>Dental</h3>
+                <p>Dental treatment services.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-capsules fa-5x" style="color: rgb(22, 121, 51);"></i>
+                <h3>Neurology</h3>
+                <p>Brain specialists.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-hospital fa-5x" style="color: rgb(171, 13, 13);"></i>
+                <h3>Orthopedics</h3>
+                <p>Bone and joint care.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Doctors -->
+    <section class="doctors" id="doctors">
+
+        <h2>Our Doctors</h2>
+
+        <div class="doctor-container">
+
+            <div class="doctor-card">
+                <img src="https://randomuser.me/api/portraits/men/1.jpg">
+                <h3>Dr. Arjun</h3>
+                <p>Cardiologist</p>
+                <button>Book Now</button>
+            </div>
+
+            <div class="doctor-card">
+                <img src="https://randomuser.me/api/portraits/women/2.jpg">
+                <h3>Dr. Neha</h3>
+                <p>Dermatologist</p>
+                <button>Book Now</button>
+            </div>
+
+            <div class="doctor-card">
+                <img src="https://randomuser.me/api/portraits/men/3.jpg">
+                <h3>Dr. Rohit</h3>
+                <p>Neurologist</p>
+                <button>Book Now</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Appointment -->
+    <section class="appointment" id="appointment">
+
+        <h2>Book Appointment</h2>
+
+        <form class="forms" id="appointmentForm">
+
+            <label for="name">Patient Name</label>
+            <input type="text" placeholder="enter your name" required>
+
+            <label for="Number">Phone Number</label>
+            <input type="tel" placeholder="Number" required>
+
+            <label for="Doctor">Select Doctor</label>
+            <select required>
+                <option>choose Doctor</option>
+                <option>Dr. Arjun</option>
+                <option>Dr. Neha</option>
+                <option>Dr. Rohit</option>
+            </select>
+
+            <label>Appointment date</label>
+            <input type="date" required>
+
+            <label>Symptoms</label>
+            <textarea rows="5" cols="10"></textarea>
+
+            <button type="submit" class="bb">Confirm Appointment</button>
+
+        </form>
+
+        <p id="msg"></p>
+
+    </section>
+
+    <!-- Dashboard -->
+    <section class="dashboard">
+
+        <h2>Patient Dashboard</h2>
+
+        <div class="dashboard-box">
+
+            <div class="box1">
+                <h3>25</h3>
+                <p>Total Appointments</p>
+            </div>
+
+            <div class="box2">
+                <h3>10</h3>
+                <p>Upcoming</p>
+            </div>
+
+            <div class="box3">
+                <h3>12</h3>
+                <p>Completed</p>
+            </div>
+
+            <div class="box4">
+                <h3>3</h3>
+                <p>Cancelled</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <div class="foot">
+        <div class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: medicare@gmail.com</p>
+
+        <p>Phone: +91 9876543210</p>
+
+        <p>Location: Chennai</p>
+
+        </div>
+        <div class="for">
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email"><br>
+        <input type="text" placeholder="Subject"><br>
+        <textarea rows="-5" cols="-10">Your Message</textarea><br>
+        <button>send Message <i class="fa-regular fa-paper-plane" style="color: rgb(177, 151, 252);"></i></button><br>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 MediCare Hospital. All Rights Reserved.</p>
+    </footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
